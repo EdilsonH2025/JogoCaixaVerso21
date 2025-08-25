@@ -1,0 +1,8 @@
+E:\CSHARP\JogoCaixaVerso\JogoCaixaVerso\bin\Debug\JogoCaixaVerso.exe.config
+E:\CSHARP\JogoCaixaVerso\JogoCaixaVerso\bin\Debug\JogoCaixaVerso.exe
+E:\CSHARP\JogoCaixaVerso\JogoCaixaVerso\bin\Debug\JogoCaixaVerso.pdb
+E:\CSHARP\JogoCaixaVerso\JogoCaixaVerso\obj\Debug\JogoCaixaVerso.csproj.AssemblyReference.cache
+E:\CSHARP\JogoCaixaVerso\JogoCaixaVerso\obj\Debug\JogoCaixaVerso.csproj.CoreCompileInputs.cache
+E:\CSHARP\JogoCaixaVerso\JogoCaixaVerso\obj\Debug\JogoCaixaVerso.exe
+E:\CSHARP\JogoCaixaVerso\JogoCaixaVerso\obj\Debug\JogoCaixaVerso.pdb
+E:\CSHARP\JogoCaixaVerso\JogoCaixaVerso\obj\Debug\JogoCaixaVerso.exe.config
